@@ -3,10 +3,10 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 @RestController
-@RequestMapping("/")
+@RequestMapping("/aniket")
 public class aniketController {
-    @GetMapping("/aniket")
-    public String aniket(){
-        return "Welcome Aniket";
+    @GetMapping
+    public String print(){
+        return "Aniket, Hello";
     }
 }
