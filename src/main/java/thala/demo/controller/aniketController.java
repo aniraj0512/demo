@@ -4,9 +4,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 @RestController
 @RequestMapping("/")
-public class afzalController {
-    @GetMapping("/afzal")
-    public String afzal(){
-        return "Welcome Afzal";
+public class aniketController {
+    @GetMapping("/aniket")
+    public String aniket(){
+        return "Welcome Aniket";
     }
 }
